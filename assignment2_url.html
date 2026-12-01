@@ -14,18 +14,18 @@
             body {
                 background-color: cornflowerblue;
                 margin: 0;
-                padding: 0;
+                padding: 0 30px;
                 font-family: Arial, Helvetica, sans-serif;
                 color: black; 
             }
 
             header {
-                background-color: rgb(10, 63, 10);
-                background: linear-gradient(135deg, #1b2a4a 0%, #2c3e50 100%);
                 background: radial-gradient(circle, #2c3e50 0%, #1b2a4a 100%);
+                max-width: 1000px;
                 min-height: 250px;
-                margin: 30px 30px 15px 30px;
+                margin: 30px auto 15px auto;
                 padding: 35px;
+                box-sizing: border-box;
                 border-radius: 8px;
                 box-shadow: 0 2px 4px;
                 border-left: 5px solid black;
@@ -67,8 +67,10 @@
             nav {
                 position: sticky;
                 top: 0;
+                z-index: 10;
                 background-color: rgb(83, 34, 34);
-                margin: 0 30px 15px 30px;
+                max-width: 1000px;
+                margin: 0 auto 15px auto;
                 border-radius: 6px;
                 box-shadow: 0 2px 5px;
                 overflow: hidden;
@@ -99,8 +101,9 @@
             main {
                 background-color: #f0f2f5;
                 max-width: 1000px;
-                margin: 0 30px 30px 30px;
+                margin: 0 auto 30px auto;
                 padding: 30px;
+                box-sizing: border-box;
                 border-radius: 8px;
                 box-shadow: 0 2px 4px;
                 border-left: 5px solid black;
@@ -146,7 +149,6 @@
                 overflow: hidden; 
                 color: white;
                 height: 200px;
-                border-radius: 6px;
                 display: flex;
                 justify-content: center;
                 align-items: center;
@@ -196,9 +198,8 @@
             
             <h2 id="development">Development</h2>
         
-        <p> It is not ready yet this is only a small demo :P </p>
+            <p> It is not ready yet this is only a small demo :P </p>
         
-    
         </main>
 
     </body>
