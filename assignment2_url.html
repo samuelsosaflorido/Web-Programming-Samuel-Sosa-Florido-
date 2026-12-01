@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Samuel Domingo Sosa Florido">
+        <meta name="description" content="First demo page of the web page for my fantasy project">
+        <title>Assignment 2</title>
+        <style>
+            html {
+                font-size: 16.5px;
+            }
+            
+            body {
+                background-color: cornflowerblue;
+                margin: 0;
+                padding: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                color: black; 
+            }
+
+            header {
+                background-color: rgb(10, 63, 10);
+                background: linear-gradient(135deg, #1b2a4a 0%, #2c3e50 100%);
+                background: radial-gradient(circle, #2c3e50 0%, #1b2a4a 100%);
+                min-height: 250px;
+                margin: 30px 30px 15px 30px;
+                padding: 35px;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px;
+                border-left: 5px solid black;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+
+            header h1 {
+                color: white;
+            }
+
+            header p {
+                color: #f0f2f5;
+            }
+
+            h1, h2, h3, h4, h5, h6 {
+                font-family: Arial, Helvetica, sans-serif; 
+                color: black; 
+                margin-top: 10px;
+                margin-bottom: 15px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            a {
+                font-family: Arial, Helvetica, sans-serif;
+                text-decoration: none;
+            }
+            
+            nav {
+                position: sticky;
+                top: 0;
+                background-color: rgb(83, 34, 34);
+                margin: 0 30px 15px 30px;
+                border-radius: 6px;
+                box-shadow: 0 2px 5px;
+                overflow: hidden;
+            }
+
+            nav ul {
+                padding: 0;
+                margin: 0;
+                display: flex;
+                align-items: center;
+            }
+
+            nav ul li {
+                list-style-type: none;
+            }
+
+            nav ul li a {
+                color: white;
+                text-transform: uppercase;
+                font-weight: bold;
+                font-size: 13px;
+                letter-spacing: 0.5px;
+                display: block;
+                padding: 16px 28px;
+                transition: background-color 0.2s ease;
+            }
+
+            main {
+                background-color: #f0f2f5;
+                max-width: 1000px;
+                margin: 0 30px 30px 30px;
+                padding: 30px;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px;
+                border-left: 5px solid black;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            p {
+                color: black;
+                font-size: 1rem; 
+                line-height: 1.6;
+                margin-top: 0; 
+                margin-bottom: 15px;
+            }
+
+            ul {
+                padding-left: 20px;
+                margin-top: -10px;
+                margin-bottom: 0;
+            }
+
+            ul li {
+                margin-top: 10px;
+                margin-bottom: 10px;
+                color: black;
+            }
+
+            .flex-container {
+                display: flex;
+                gap: 20px;
+                align-items: center;
+            }
+
+            .itemA {
+                flex: 2;
+            }
+
+            .itemB {
+                flex: 1;
+                background-color: #1e293b;
+                border-radius: 6px; 
+                overflow: hidden; 
+                color: white;
+                height: 200px;
+                border-radius: 6px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .itemB img {
+                width: 100%; 
+                height: 100%; 
+                object-fit: cover; 
+                object-position: center; 
+            }
+        </style>
+    </head>
+
+    <body>
+        
+        <header>
+            <h1>Assignment 2</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#concept">Main concept</a></li>
+                <li><a href="#development">Development</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="flex-container">
+                <div class="itemA">
+                    <h2 id="overview">Overview of the first demo for the final project</h2>
+                    <p>For the final project I made up my mind and want to make a simple website for my fantasy project focused mostly in the character design and some aspects of the world</p>
+                    <p>Yes this is a random image that I took because I need to create some pixel art but we're working on it :D </p>
+                    <p>So let's begin with our adventure!</p>
+                </div>
+
+                <div class="itemB">
+                    <img src="images/fantasy.jpg" alt="demo pixel art images">
+                </div>
+            </div>
+
+            <h2 id="concept">Main concept</h2>
+            <p> After a time I decided to focus mostly on the development of a concept that I could easily undertake, even though it would have to be extremely basic. In this website I would like to talk about the main characters, their design, the working process, some cultural aspects of the world and so on</p>
+            <p> As I mentioned before, I take fantasy sagas, such as Lord of the Rings by Tolkien; The Elder Scrolls by Bethesda or Game of Thrones by George RR Martin as a main source of inspiration</p>
+            <p>In this web site I do want to show the first continen of my world, which families are rulling and who are the main characters. Without spoiling since I am writing the novel at the same time I am developing this final project lol </p>
+            
+            <h2 id="development">Development</h2>
+        
+        <p> It is not ready yet this is only a small demo :P </p>
+        
+    
+        </main>
+
+    </body>
+</html>
